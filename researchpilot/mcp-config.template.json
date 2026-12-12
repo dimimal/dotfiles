@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "researchpilot": {
+      "type": "local",
+      "command": "<DOTFILES_DIR>/researchpilot/.venv/bin/python",
+      "args": [
+        "-m",
+        "researchpilot.mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "<DOTFILES_DIR>/researchpilot"
+      },
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

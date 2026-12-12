@@ -64,6 +64,7 @@ just setup-windows-arm64
 | Oh My Posh | — | — | ✓ (if missing) | ✓ (if missing) |
 | git config | ✓ | ✓ | ✓ | ✓ |
 | `vim` → `nvim` alias | ✓ | ✓ | ✓ | — |
+| ResearchPilot MCP + `ultraresearch` skill | ✓ (optional) | ✓ (optional) | — | — |
 
 ---
 
@@ -82,6 +83,8 @@ just install-tmux       # install tmux config + TPM only
 just install-zsh        # install zsh / Prezto config only
 just install-git        # install git config only
 just install-plugins    # run :PlugInstall in nvim/vim
+just install-researchpilot # install ResearchPilot venv, ultraresearch skill & MCP config (supports --dry-run)
+just check-researchpilot   # verify ResearchPilot installation health
 
 just backup             # back up existing config with timestamp
 just check              # show which tools are installed
@@ -189,6 +192,12 @@ dotfiles/
 ├── gitconfig                   # git config
 ├── redshift/
 │   └── redshift.conf           # Redshift (screen color temperature)
+├── researchpilot/              # Adapted from JosephElvisMaman1/ResearchPilot-Skills (MCP + ultraresearch + setup.sh)
+│   ├── setup.sh                # Idempotent installer (--dry-run, --check, --uninstall)
+│   ├── researchpilot/          # Stdlib-only academic research engine & MCP server
+│   ├── skills/ultraresearch/   # Multi-agent Copilot CLI literature-review skill
+│   ├── plugin/skills/          # 9 methodological skills
+│   └── tests/                  # Offline unit & MCP protocol tests
 └── scripts/
     ├── common.sh               # Shared helpers for Unix scripts
     ├── setup-linux.sh          # Linux installer

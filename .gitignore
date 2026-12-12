@@ -2,3 +2,12 @@ tmux/resurrect
 vim/plugged
 tmux/plugins
 .netrwhist
+
+# Python / ResearchPilot runtime & test artifacts
+researchpilot/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+researchpilot/build/
+researchpilot/dist/

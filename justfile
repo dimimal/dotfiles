@@ -93,6 +93,16 @@ install-git:
     cp "{{dotfiles_dir}}/gitconfig" "$HOME/.gitconfig"
     echo "[✓] git config installed"
 
+# Install ResearchPilot (isolated venv + ultraresearch Copilot skill + MCP registration)
+[unix]
+install-researchpilot *args:
+    @bash {{dotfiles_dir}}/researchpilot/setup.sh {{args}}
+
+# Verify ResearchPilot installation health (read-only)
+[unix]
+check-researchpilot:
+    @bash {{dotfiles_dir}}/researchpilot/setup.sh --check
+
 
 [unix]
 install-plugins:

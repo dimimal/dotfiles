@@ -192,7 +192,7 @@ dotfiles/
 ├── gitconfig                   # git config
 ├── redshift/
 │   └── redshift.conf           # Redshift (screen color temperature)
-├── researchpilot/              # ResearchPilot v2 MCP server, ultraresearch skill & setup.sh
+├── researchpilot/              # Adapted from JosephElvisMaman1/ResearchPilot-Skills (MCP + ultraresearch + setup.sh)
 │   ├── setup.sh                # Idempotent installer (--dry-run, --check, --uninstall)
 │   ├── researchpilot/          # Stdlib-only academic research engine & MCP server
 │   ├── skills/ultraresearch/   # Multi-agent Copilot CLI literature-review skill

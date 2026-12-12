@@ -2,6 +2,15 @@
 
 Self-contained packaging of the **ResearchPilot v2** stdlib-only academic research engine & MCP server together with the **`ultraresearch`** multi-agent Copilot CLI skill.
 
+## Origin & Attribution
+
+This bundle is **adapted and extended** from the open-source MIT-licensed project **[JosephElvisMaman1/ResearchPilot-Skills](https://github.com/JosephElvisMaman1/ResearchPilot-Skills)** (base commit `469312b`).
+
+Key alterations and additions in this dotfiles packaging:
+- **Dotfiles packaging & installer**: Bundled into `researchpilot/` with an idempotent `setup.sh` (`--dry-run`, `--check`, `--uninstall`, `--with-methodological-skills`) and `just` recipes (`just install-researchpilot`, `just check-researchpilot`).
+- **Extended CS/ML research integrations**: Added arXiv HTML full-text reading, HuggingFace Papers & Datasets search/card inspection, OpenReview API v2 zero-auth peer reviews with title-search fallback, and DataCite/arXiv DOI fallback.
+- **Copilot CLI `ultraresearch` fleet**: Added the deterministic 6-stage multi-agent Copilot CLI literature-review skill (`skills/ultraresearch/`) alongside the upstream 9 methodological skills (`plugin/skills/`).
+
 ## What's Included
 
 - **`researchpilot/`** — Zero-dependency Python 3.9+ library, CLI, and stdio JSON-RPC 2.0 MCP server covering:
@@ -79,4 +88,4 @@ python3 ~/.copilot/skills/ultraresearch/scripts/ultraresearch.py "dataset genera
 
 ## License
 
-ResearchPilot source code is MIT-licensed (see `LICENSE`).
+Adapted from [JosephElvisMaman1/ResearchPilot-Skills](https://github.com/JosephElvisMaman1/ResearchPilot-Skills), MIT-licensed (see `LICENSE`).

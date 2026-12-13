@@ -64,6 +64,7 @@ just setup-windows-arm64
 | Oh My Posh | — | — | ✓ (if missing) | ✓ (if missing) |
 | git config | ✓ | ✓ | ✓ | ✓ |
 | `vim` → `nvim` alias | ✓ | ✓ | ✓ | — |
+| `ultrareview` Copilot CLI skill | ✓ (optional) | ✓ (optional) | — | — |
 
 ---
 
@@ -82,6 +83,8 @@ just install-tmux       # install tmux config + TPM only
 just install-zsh        # install zsh / Prezto config only
 just install-git        # install git config only
 just install-plugins    # run :PlugInstall in nvim/vim
+just install-ultrareview # install ultrareview Copilot CLI skill (supports --dry-run)
+just check-ultrareview   # verify ultrareview skill installation health
 
 just backup             # back up existing config with timestamp
 just check              # show which tools are installed
@@ -189,6 +192,11 @@ dotfiles/
 ├── gitconfig                   # git config
 ├── redshift/
 │   └── redshift.conf           # Redshift (screen color temperature)
+├── ultrareview/                # Multi-agent Copilot CLI review & debugging skill (Claude Code port)
+│   ├── setup.sh                # Idempotent installer (--dry-run, --check, --uninstall)
+│   ├── SKILL.md                # Copilot CLI skill definition
+│   ├── scripts/                # Stdlib Python fleet driver (ultrareview.py, copilot_fleet.py)
+│   └── references/             # Design notes & PR ref-resolution guide
 └── scripts/
     ├── common.sh               # Shared helpers for Unix scripts
     ├── setup-linux.sh          # Linux installer

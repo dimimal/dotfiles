@@ -2,3 +2,5 @@ tmux/resurrect
 vim/plugged
 tmux/plugins
 .netrwhist
+__pycache__/
+*.py[cod]

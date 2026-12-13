@@ -93,6 +93,16 @@ install-git:
     cp "{{dotfiles_dir}}/gitconfig" "$HOME/.gitconfig"
     echo "[✓] git config installed"
 
+# Install ultrareview Copilot CLI skill (supports --dry-run, --uninstall, etc.)
+[unix]
+install-ultrareview *ARGS:
+    @bash "{{dotfiles_dir}}/ultrareview/setup.sh" {{ARGS}}
+
+# Verify ultrareview Copilot CLI skill installation health
+[unix]
+check-ultrareview:
+    @bash "{{dotfiles_dir}}/ultrareview/setup.sh" --check
+
 
 [unix]
 install-plugins:
